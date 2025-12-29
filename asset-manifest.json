@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/jeevaprasanth/Task-Manager/static/css/main.c80e210a.css",
+    "main.js": "/jeevaprasanth/Task-Manager/static/js/main.64c0a7b0.js",
+    "index.html": "/jeevaprasanth/Task-Manager/index.html",
+    "main.c80e210a.css.map": "/jeevaprasanth/Task-Manager/static/css/main.c80e210a.css.map",
+    "main.64c0a7b0.js.map": "/jeevaprasanth/Task-Manager/static/js/main.64c0a7b0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c80e210a.css",
+    "static/js/main.64c0a7b0.js"
+  ]
+}
