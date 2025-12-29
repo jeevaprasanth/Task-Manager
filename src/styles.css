@@ -1,0 +1,123 @@
+/* 🌞 LIGHT MODE (default) */
+body {
+  background-color: #f8f9fa;
+  color: #212529;
+  transition: all 0.3s ease;
+}
+
+/* 🌙 DARK MODE */
+body.dark-mode {
+  background-color: #121212;
+  color: #f1f1f1;
+}
+
+/* Cards / containers */
+.dark-mode .card,
+.dark-mode .container {
+  background-color: #1e1e1e;
+  color: #ffffff;
+}
+
+/* Inputs */
+.dark-mode input,
+.dark-mode textarea {
+  background-color: #2a2a2a;
+  color: #ffffff;
+  border: 1px solid #444;
+}
+
+/* Navbar */
+.dark-mode .navbar {
+  background-color: #000 !important;
+}
+
+/* Buttons */
+.dark-mode .btn-outline-light {
+  border-color: #fff;
+  color: #fff;
+}
+.dark-mode .btn-outline-light:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+/* 🌞 LIGHT MODE PLACEHOLDER */
+::placeholder {
+  color: #6c757d;
+  opacity: 1; /* Firefox fix */
+}
+
+/* 🌙 DARK MODE PLACEHOLDER */
+.dark-mode ::placeholder {
+  color: #b0b0b0;
+  opacity: 1;
+}
+
+/* 🔧 Browser specific fixes */
+.dark-mode input::placeholder,
+.dark-mode textarea::placeholder {
+  color: #b0b0b0;
+}
+
+.dark-mode input:-ms-input-placeholder,
+.dark-mode textarea:-ms-input-placeholder {
+  color: #b0b0b0;
+}
+
+.dark-mode input::-ms-input-placeholder,
+.dark-mode textarea::-ms-input-placeholder {
+  color: #b0b0b0;
+}
+
+
+
+.dark-mode .form-control {
+  background-color: #2c2c2c;
+  color: white;
+  border: 1px solid #555;
+}
+.dropdown-menu {
+  min-width: 220px;
+}
+
+.dropdown-item:hover {
+  background-color: #f2f2f2;
+}
+
+.dark-mode .dropdown-menu {
+  background-color: #1e1e1e;
+}
+
+.dark-mode .dropdown-item {
+  color: white;
+}
+/* Dropdown animation */
+/* Dropdown animation */
+.dropdown-animate {
+  opacity: 0;
+  transform: translateY(-8px);
+  transition: all 0.25s ease;
+  pointer-events: none;
+  display: block;
+  right: 0;
+  top: 100%;
+}
+
+.dropdown-animate.open {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+/* Mobile spacing */
+@media (max-width: 768px) {
+  .dropdown-menu {
+    width: 100%;
+  }
+
+  .navbar-nav .nav-link {
+    padding: 10px 0;
+  }
+}
+
+
